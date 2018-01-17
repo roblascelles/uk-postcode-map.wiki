@@ -9,7 +9,7 @@ A quick Google brings up http://random.dev.openstreetmap.org/postcode_shapes/, w
 ### 2. View the data
 Before we go any further, let's have a look at what we've got: download, install  & run [QGIS](http://qgis.org/); then add a vector layer containing the downloaded the .shp file (hit ![](QGIS-Add Vector Layer.gif) or click Layer > "Add Vector Layer"), select "EPSG:3395" as the [Coordinate Reference System](http://en.wikipedia.org/wiki/Spatial_reference_system) (CRS), and you should see something like:
 
-![](QGIS-UK Postcode Areas.gif)
+![](QGIS-UK%20Postcode%20Areas.gif)
 
 ### 3. Clean the data
 
@@ -53,7 +53,7 @@ Looks like we've intersected a bit of Ireland into a UK postcode - we can use QG
 
 Let's make sure we've managed to retain the postcode fields - in QGIS, right-click on the layer in the TOC, select Properties and then, under the Labels tab, check the "Display labels" box & select the "NAME" field as the label:
 
-![](QGIS-UK Postcode Areas Cleaned.gif)
+![](QGIS-UK%20Postcode%20Areas%20Cleaned.gif)
 
 
 ### 4. Simplify Geometries
