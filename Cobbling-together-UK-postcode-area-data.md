@@ -7,7 +7,7 @@ A quick Google brings up http://random.dev.openstreetmap.org/postcode_shapes/, w
 
 
 ### 2. View the data
-Before we go any further, let's have a look at what we've got: download, install  & run [QGIS](http://qgis.org/); then add a vector layer containing the downloaded the .shp file (hit ![](QGIS-Add Vector Layer.gif) or click Layer > "Add Vector Layer"), select "EPSG:3395" as the [Coordinate Reference System](http://en.wikipedia.org/wiki/Spatial_reference_system) (CRS), and you should see something like:
+Before we go any further, let's have a look at what we've got: download, install  & run [QGIS](http://qgis.org/); then add a vector layer containing the downloaded the .shp file (hit ![](QGIS-Add%20Vector%20Layer.gif) or click Layer > "Add Vector Layer"), select "EPSG:3395" as the [Coordinate Reference System](http://en.wikipedia.org/wiki/Spatial_reference_system) (CRS), and you should see something like:
 
 ![](QGIS-UK%20Postcode%20Areas.gif)
 
